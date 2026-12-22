@@ -23,6 +23,40 @@
 
 ---
 
+---
+
+<h2 align="center">🚀 Introducing AM Pay</h2>
+
+<p align="center">
+  Don't want to manage your own server or payment infrastructure?
+  Try <strong>AM Pay</strong>, my official UPI payment platform
+  for developers, businesses and online merchants.
+</p>
+
+<p align="center">
+  ✅ UPI Payments & QR Codes &nbsp;•&nbsp; ✅ Shopify Integration<br>
+  ✅ Payment Links &nbsp;•&nbsp; ✅ Developer APIs & Webhooks<br>
+  ✅ Merchant Dashboard &nbsp;•&nbsp; ✅ Dedicated Onboarding Support
+</p>
+
+<h3 align="center">🎁 Get ₹100 FREE Signup Credit!</h3>
+
+<p align="center">
+  <a href="https://ampay.in/">
+    <img src="https://img.shields.io/badge/🚀_Get_Started_with_AM_Pay-00A86B?style=for-the-badge" alt="Get Started with AM Pay"/>
+  </a>
+</p>
+
+<p align="center">
+  🌐 <a href="https://ampay.in/"><strong>https://ampay.in/</strong></a>
+</p>
+
+<p align="center">
+  Built with ❤️ by <a href="https://mayankdeveloper.site/">Mayank Singh</a>
+</p>
+
+---
+
 ## 🚀 Quick Installation
 
 UPI Gateway includes a browser-based installer. For a hosting-server installation, use the prepared production package: it includes the production `vendor/` dependencies and compiled frontend assets, so **SSH, Composer, Node.js, and npm are not required on the hosting server**.
